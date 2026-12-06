@@ -1,0 +1,7 @@
+{
+  "name": "archipelago",
+  "version": "1.0.0",
+  "description": "Procedural islands with relief, drained rivers, lakes, biomes and named towns.",
+  "license": "MIT",
+  "scripts": { "test": "node --test test/*.test.mjs", "start": "python3 -m http.server 8000" }
+}
